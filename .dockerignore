@@ -1,0 +1,12 @@
+node_modules
+dist
+.git
+.gitignore
+test
+vitest.config.ts
+scripts
+*.md
+.env
+.env.example
+Dockerfile
+.dockerignore
